@@ -11,7 +11,7 @@
 
 PRESEN-X is an AI-powered attendance system for classrooms. It combines face recognition and voice biometrics with a teacher/student portal so attendance can be captured, reviewed, and stored with minimal manual work.
 
-**Live application:** [presenx.streamlit.app](https://presenx.streamlit.app/)
+**Live application:** [presenx.streamlit.app](https://presenx-landing.vercel.app/)
 
 **Landing page:** [PRESEN-X Frontend](https://github.com/piyushhh-glitch/PRESEN-X-Frontend)
 
