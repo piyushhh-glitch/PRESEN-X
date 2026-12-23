@@ -1,107 +1,226 @@
-# PRESEN-X
+# PRESEN-X 🎓
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
-[![librosa](https://img.shields.io/badge/librosa-Audio%20AI-6A1B9A)](https://librosa.org/)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/librosa-Audio%20AI-6A1B9A?style=for-the-badge" alt="librosa">
+</p>
 
-PRESEN-X is an AI-powered attendance system for classrooms. It combines face recognition and voice biometrics with a teacher/student portal so attendance can be captured, reviewed, and stored with minimal manual work.
+## About PRESEN-X
 
-**Live application:** [presenx.streamlit.app](https://presenx-landing.vercel.app/)
+**PRESEN-X** is an AI-powered classroom attendance management system that combines face recognition and voice biometrics to make attendance tracking smarter, faster, and more efficient.
 
-**Landing page:** [PRESEN-X Frontend](https://github.com/piyushhh-glitch/PRESEN-X-Frontend)
+It provides dedicated teacher and student portals, allowing classroom attendance to be managed through automated biometric identification instead of relying entirely on manual attendance.
 
-## Features
+### What does PRESEN-X offer?
 
-- Teacher registration and password-based login
-- Student registration and face-based login
-- Optional voice enrollment for students
-- Face-recognition attendance from camera snapshots or uploaded classroom photos
-- Voice-recognition attendance from classroom audio
-- Subject and section management for teachers
-- Student enrollment through a shareable subject code or QR code
-- Student attendance dashboard
-- Teacher attendance history and session summaries
-- Supabase/PostgreSQL persistence
-- Separate Flask landing page for product presentation
+- **AI-Based Face Recognition:** Identifies registered students from classroom photographs and camera snapshots.
+- **Voice Biometric Identification:** Uses enrolled voice samples to recognize students from classroom audio recordings.
+- **Dual User Portals:** Provides separate interfaces for teachers and students with role-specific functionality.
+- **Subject Management:** Allows teachers to create subjects, manage sections and organize student enrollments.
+- **QR-Based Enrollment:** Enables students to join subjects using unique enrollment codes or QR codes.
+- **Automated Attendance:** Generates present and absent results based on biometric recognition.
+- **Attendance Review:** Allows teachers to verify recognition results before saving attendance sessions.
+- **Centralized Records:** Stores attendance information and makes it accessible through teacher and student dashboards.
 
-## Screenshots
+The system brings biometric recognition, classroom management and attendance tracking together in one platform.
 
-### Landing page
+**Live Application:** [PRESEN-X App](https://presenx.streamlit.app/)
 
-![PRESEN-X landing page](image.png)
+**Landing Page:** [PRESEN-X Website](https://presenx-landing.vercel.app/)
 
-### Teacher dashboard
+**Landing Page Repository:** [PRESEN-X Frontend](https://github.com/piyushhh-glitch/PRESEN-X-Frontend)
 
-![Teacher dashboard](image-1.png)
+---
 
-### Face-recognition attendance
+## 🖥️ Application Screenshots
 
-![Face-recognition attendance](image-2.png)
+### Landing Page
 
-### Voice attendance
+![PRESEN-X Landing Page](assets/image.png)
 
-![Voice attendance](image-3.png)
+### Teacher Dashboard
 
-### Attendance records
+![Teacher Dashboard](assets/image-1.png)
 
-![Attendance records](image-4.png)
+### Face Recognition Attendance
 
-### Student dashboard
+![Face Recognition Attendance](assets/image-2.png)
 
-![Student dashboard](image-5.png)
+### Voice Attendance
 
-## How it works
+![Voice Attendance](assets/image-3.png)
 
-1. A teacher creates an account and signs in to the teacher portal.
-2. The teacher creates a subject and shares its join code or QR code.
-3. A student joins the subject, registers a face, and may optionally register a voice sample.
-4. The teacher captures classroom photos or records classroom audio.
-5. PRESEN-X identifies enrolled students and generates a present/absent review table.
-6. The teacher confirms the results and saves the attendance session.
+### Attendance Records
 
-## Technology stack
+![Attendance Records](assets/image-4.png)
 
-| Layer | Technology |
+### Student Dashboard
+
+![Student Dashboard](assets/image-5.png)
+
+---
+
+## ✨ Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Face Recognition
+
+Identify enrolled students from classroom photos and camera snapshots using facial biometrics.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ Voice Biometrics
+
+Recognize enrolled students through classroom audio using voice-based identification.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👨‍🏫 Teacher Portal
+
+Create subjects, manage student enrollments, conduct attendance sessions and review results.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Student Portal
+
+Register using facial recognition, join subjects and access personal attendance records.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Attendance Dashboard
+
+View attendance history, session summaries and individual student records.
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 QR-Based Enrollment
+
+Join subjects conveniently through unique enrollment codes or QR codes.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⚙️ How It Works
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 01
+
+👨‍🏫
+
+**Teacher Setup**
+
+</td>
+<td align="center" width="25%">
+
+### 02
+
+🎓
+
+**Student Enrollment**
+
+</td>
+<td align="center" width="25%">
+
+### 03
+
+🤖
+
+**Biometric Recognition**
+
+</td>
+<td align="center" width="25%">
+
+### 04
+
+📊
+
+**Attendance Records**
+
+</td>
+</tr>
+</table>
+
+1. **Teacher Setup:** Teachers register, log in and create subjects with unique enrollment codes or QR codes.
+2. **Student Enrollment:** Students join subjects, register their faces and optionally enroll voice samples.
+3. **Attendance Capture:** Teachers provide classroom photos or audio recordings for biometric recognition.
+4. **AI Recognition:** The system identifies enrolled students and generates attendance results.
+5. **Review & Confirmation:** Teachers review the generated present/absent results before saving.
+6. **Record Management:** Confirmed attendance is stored in the database and made available through the dashboards.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
 |---|---|
-| Main application | Python, Streamlit |
-| Face recognition | dlib, `face_recognition_models`, NumPy, scikit-learn SVM |
-| Voice recognition | Resemblyzer, librosa |
-| Database | Supabase / PostgreSQL |
-| Authentication | bcrypt for teacher passwords |
-| QR codes | Segno |
-| Landing page | Flask, HTML, CSS, JavaScript |
+| Language | Python |
+| Application | Streamlit |
+| Backend | Flask |
+| Face Recognition | dlib, face_recognition, scikit-learn |
+| Voice Recognition | Resemblyzer, librosa |
+| Database | Supabase, PostgreSQL |
+| Frontend | HTML, CSS, JavaScript |
+| Authentication | bcrypt |
+| QR Code | Segno |
 
-## Project structure
+---
 
-```text
-PRESEN-X/
-├── app.py                         # Streamlit entry point
-├── requirements.txt               # Python dependencies
-├── database/
-│   └── schema.sql                 # Supabase database schema
-├── src/
-│   ├── components/                # Dialogs, cards, headers, and UI components
-│   ├── database/                  # Supabase client and data-access functions
-│   ├── pipelines/                 # Face and voice recognition pipelines
-│   ├── screens/                   # Home, student, and teacher screens
-│   └── ui/                        # Shared Streamlit styling
-└── .streamlit/
-    └── secrets.toml               # Local Supabase credentials; do not commit
-```
+## 🗄️ Database Architecture
 
-The landing page is maintained separately in [`PRESEN-X-Frontend`](https://github.com/piyushhh-glitch/PRESEN-X-Frontend).
+PRESEN-X uses **Supabase with PostgreSQL** for persistent data storage and management.
 
-## Database model
+### Entity Relationship Diagram
 
-The Supabase schema contains five core tables:
+<p align="center">
+  <img src="assets/supabase-database.png" width="100%" alt="PRESEN-X Supabase Database Schema">
+</p>
 
-- `teachers` — teacher accounts and bcrypt password hashes
-- `students` — student names and biometric embeddings
-- `subjects` — subject metadata owned by teachers
-- `subject_students` — student-to-subject enrollment relationships
-- `attendance` — timestamped attendance results for each subject and student
+### Database Tables
+
+| Table | Purpose |
+|---|---|
+| `teachers` | Teacher accounts and authentication details |
+| `students` | Student information and biometric embeddings |
+| `subjects` | Subject details managed by teachers |
+| `subject_students` | Student-to-subject enrollment relationships |
+| `attendance` | Attendance records and session results |
+
+---
+
+## 🌐 Project Links
+
+- **Main Application:** https://presenx.streamlit.app/
+- **Landing Page:** https://presenx-landing.vercel.app/
+- **Frontend Repository:** https://github.com/piyushhh-glitch/PRESEN-X-Frontend
+
+---
+
+## 👨‍💻 Author
+
+**Piyush Thakur**
+
+[GitHub](https://github.com/piyushhh-glitch)
